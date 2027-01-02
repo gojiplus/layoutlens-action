@@ -2,7 +2,7 @@
 
 ## [Unreleased]
 
-- The default `python-version` is 3.13, the floor LayoutLens now requires.
+- The default `python-version` is 3.14, the floor LayoutLens now requires.
 
 ## [3.0.0] - 2026-09-12
 
